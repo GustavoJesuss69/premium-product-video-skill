@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.wav
+*.log
+.DS_Store
+.venv/
+venv/
+examples/coffee-mug/assets/
